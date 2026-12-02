@@ -29,6 +29,8 @@
       "ToastWindowDuration": 3.0,
       "ToastWindowFadeDuration": 1.0,
       "ToastWindowPlacement": "BottomRight",
+      "ToastWindowMonitor": "ActiveMonitor",
+      "ToastWindowMonitorDeviceName": "",
       "ToastWindowSize": "400, 300",
       "ToastWindowLeftClickAction": "OpenUrl",
       "ToastWindowRightClickAction": "CloseNotification",
@@ -157,10 +159,13 @@
         "DimAllExceptSelection": false,
         "ToolbarItems": [],
         "CompactToolbar": false,
+        "UseCustomToolbarButtonSize": false,
+        "ToolbarButtonSize": 32,
         "RegionCaptureActionRightClick": "RemoveShapeCancelCapture",
         "RegionCaptureActionMiddleClick": "SwapToolType",
         "RegionCaptureActionX1Click": "CaptureFullscreen",
         "RegionCaptureActionX2Click": "CaptureActiveMonitor",
+        "MagnifierScrollAction": "Resize",
         "ShowInfo": true,
         "UseCustomInfoText": false,
         "CustomInfoText": "X: $x, Y: $y$nR: $r, G: $g, B: $b$nHex: $hex",
@@ -246,9 +251,8 @@
         "ShowRegion": true
       },
       "OCROptions": {
-        "Language": "en-US",
-        "ScaleFactor": 2.0,
         "SingleLine": false,
+        "SeparateParagraphs": true,
         "Silent": false,
         "AutoCopy": false,
         "ServiceLinks": [
@@ -278,7 +282,13 @@
           }
         ],
         "CloseWindowAfterOpeningServiceLink": false,
-        "SelectedServiceLink": 0
+        "SelectedServiceLink": 0,
+        "WindowState": {
+          "Location": "0, 0",
+          "Size": "0, 0",
+          "IsMaximized": false
+        },
+        "ResultPanelWidth": 0.0
       }
     },
     "UseDefaultUploadSettings": true,
@@ -443,9 +453,16 @@
         "IsWindowMaximized": true,
         "WindowWidth": 1280.0,
         "WindowHeight": 720.0,
+        "WindowX": null,
+        "WindowY": null,
+        "AutoSizeWindow": false,
+        "TopToolbarOffsetX": 0.0,
+        "TopToolbarOffsetY": 0.0,
+        "CompactToolbar": false,
         "ShowExitConfirmation": true,
         "ZoomToFitOnOpen": false,
         "QuickCrop": true,
+        "RightClickDeletesShape": false,
         "AutoCloseEditorOnTask": false,
         "AutoCopyImageToClipboard": false,
         "ShowInsertImageDialog": true,
@@ -456,6 +473,8 @@
           {
             "Id": "File",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "",
             "SecondaryHotkey": null
@@ -463,6 +482,8 @@
           {
             "Id": "Select",
             "BeginGroup": true,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "V",
             "SecondaryHotkey": null
@@ -470,6 +491,8 @@
           {
             "Id": "Rectangle",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "R",
             "SecondaryHotkey": null
@@ -477,6 +500,8 @@
           {
             "Id": "Ellipse",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "E",
             "SecondaryHotkey": null
@@ -484,6 +509,8 @@
           {
             "Id": "Line",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "L",
             "SecondaryHotkey": null
@@ -491,6 +518,8 @@
           {
             "Id": "Arrow",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "A",
             "SecondaryHotkey": null
@@ -498,6 +527,8 @@
           {
             "Id": "Freehand",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "F",
             "SecondaryHotkey": null
@@ -505,6 +536,8 @@
           {
             "Id": "Text",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "T",
             "SecondaryHotkey": null
@@ -512,6 +545,8 @@
           {
             "Id": "SpeechBalloon",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "O",
             "SecondaryHotkey": null
@@ -519,6 +554,8 @@
           {
             "Id": "Step",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "N",
             "SecondaryHotkey": null
@@ -526,6 +563,8 @@
           {
             "Id": "Image",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "I",
             "SecondaryHotkey": null
@@ -533,6 +572,8 @@
           {
             "Id": "Clone",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "D",
             "SecondaryHotkey": null
@@ -540,6 +581,8 @@
           {
             "Id": "Emoji",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "J",
             "SecondaryHotkey": null
@@ -547,6 +590,8 @@
           {
             "Id": "Cursor",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "K",
             "SecondaryHotkey": null
@@ -554,6 +599,8 @@
           {
             "Id": "Highlight",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "H",
             "SecondaryHotkey": null
@@ -561,6 +608,8 @@
           {
             "Id": "SmartEraser",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "W",
             "SecondaryHotkey": null
@@ -568,6 +617,8 @@
           {
             "Id": "Blur",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "B",
             "SecondaryHotkey": null
@@ -575,6 +626,8 @@
           {
             "Id": "Pixelate",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "P",
             "SecondaryHotkey": null
@@ -582,6 +635,8 @@
           {
             "Id": "Magnify",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "M",
             "SecondaryHotkey": null
@@ -589,6 +644,8 @@
           {
             "Id": "Spotlight",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "S",
             "SecondaryHotkey": null
@@ -596,6 +653,8 @@
           {
             "Id": "Crop",
             "BeginGroup": true,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "C",
             "SecondaryHotkey": null
@@ -603,6 +662,8 @@
           {
             "Id": "CutOut",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "U",
             "SecondaryHotkey": null
@@ -610,6 +671,8 @@
           {
             "Id": "Background",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "",
             "SecondaryHotkey": null
@@ -617,6 +680,8 @@
           {
             "Id": "ImageEffects",
             "BeginGroup": false,
+            "SpacerWidth": 0,
+            "HideSpacerLine": false,
             "IsVisible": true,
             "Hotkey": "",
             "SecondaryHotkey": null
@@ -655,6 +720,7 @@
         "SpeechBalloonTextBold": true,
         "SpeechBalloonTextItalic": false,
         "SpeechBalloonTail": true,
+        "SpeechBalloonAutoSize": false,
         "StepBorderColorHex": "#00FFFFFF",
         "StepFillColorHex": "#FFF23C3C",
         "StepTextColorHex": "#FFFAFAFA",
@@ -668,6 +734,9 @@
         "PixelateStrength": 20.0,
         "MagnifierStrength": 2.0,
         "MagnifierEllipse": false,
+        "MagnifierBorderColorHex": "#00FFFFFF",
+        "MagnifierThickness": 4,
+        "MagnifierBorderStyle": "Solid",
         "SpotlightStrength": 30.0,
         "SpotlightBlur": 0.0,
         "SpotlightEllipse": false,
@@ -832,7 +901,7 @@
   "TaskbarProgressEnabled": true,
   "UseWhiteShareXIcon": false,
   "RememberMainFormPosition": false,
-  "MainFormPosition": "208, 208",
+  "MainFormPosition": "260, 260",
   "RememberMainFormSize": false,
   "MainFormSize": "1424, 804",
   "TrayLeftClickAction": "RectangleRegion",
@@ -848,6 +917,7 @@
     "UseSystemAccentColor": true,
     "IconPack": "Modern",
     "CompactMode": false,
+    "AlwaysExpandScrollBars": false,
     "SidebarSpacing": null,
     "MenuSpacing": null,
     "ToolMenuSpacing": null,
@@ -864,7 +934,9 @@
   "ShowColumns": true,
   "TaskListViewColumnWidths": [],
   "ImagePreview": "Automatic",
+  "ImagePreviewLocation": "Side",
   "ImagePreviewWidth": 300,
+  "ImagePreviewHeight": 250,
   "ShowThumbnailTitle": true,
   "ThumbnailTitleLocation": "Top",
   "ThumbnailSize": "200, 150",
@@ -876,6 +948,7 @@
   "MaxUploadFailRetry": 1,
   "HistorySaveTasks": false,
   "HistoryCheckURL": false,
+  "HistorySaveOCRText": false,
   "RecentTasks": null,
   "RecentTasksSave": false,
   "RecentTasksMaxCount": 10,
@@ -893,7 +966,8 @@
     "RememberSearchText": false,
     "SearchText": "",
     "Favorites": false,
-    "HistoryListWidth": 720.0
+    "HistoryListWidth": 720.0,
+    "Columns": null
   },
   "ImageHistorySettings": {
     "RememberWindowState": true,
@@ -986,5 +1060,5 @@
   "DropAlignment": "BottomRight",
   "DropOpacity": 100,
   "DropHoverOpacity": 255,
-  "ApplicationVersion": "22.4.0"
+  "ApplicationVersion": "22.5.0"
 }
