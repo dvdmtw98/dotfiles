@@ -844,7 +844,7 @@
   "ShowStartScreen": false,
   "ShowIconPackPrompt": false,
   "FileUploadDefaultDirectory": "",
-  "NameParserAutoIncrementNumber": 163,
+  "NameParserAutoIncrementNumber": 164,
   "QuickTaskPresets": [
     {
       "Name": "Save, Upload, Copy URL",
@@ -1027,6 +1027,7 @@
   "ActionsToolbarLockPosition": false,
   "ActionsToolbarStayTopMost": true,
   "RecentColors": [
+    "153, 153, 153",
     "ButtonFace",
     "Gainsboro"
   ],
